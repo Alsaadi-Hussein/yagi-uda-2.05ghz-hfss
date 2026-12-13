@@ -1,0 +1,6 @@
+*.hfssresults/
+*.lock
+*.auto
+*.asol
+.DS_Store
+Thumbs.db

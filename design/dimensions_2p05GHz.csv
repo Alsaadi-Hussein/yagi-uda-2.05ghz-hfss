@@ -1,0 +1,12 @@
+item,in_wavelengths,value_mm
+wavelength,1.000,146.24
+reflector_length,0.495,72.39
+driven_dipole_length,0.460,67.27
+driven_half_length_(LD-gap)/2,,33.14
+director_length,0.395,57.76
+reflector_to_driven_spacing,0.225,32.90
+driven_to_director_spacing,0.150,21.94
+boom_length,0.375,54.84
+wire_radius,,1.00
+feed_gap,,1.00
+quarter_wave_sleeve_balun,0.250,36.56

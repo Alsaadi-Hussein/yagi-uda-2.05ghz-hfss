@@ -1,0 +1,17 @@
+# HFSS 15 local design variables (HFSS > Design Properties > Local Variables)
+# Note: HFSS variable names are case-insensitive, and "r" is reserved.
+f0     2.05                  # design frequency in GHz (unitless)
+lam    299.792458/f0*1mm     # free-space wavelength
+kR     0.495                 # reflector length / lambda
+kD     0.46                  # driven dipole length / lambda
+kDir   0.395                 # director length / lambda
+kSR    0.225                 # reflector-to-driven spacing / lambda
+kSD    0.15                  # driven-to-director spacing / lambda
+LR     kR*lam
+LD     kD*lam
+LDir   kDir*lam
+SR     kSR*lam
+SD     kSD*lam
+rw     1mm                   # wire radius
+gap    1mm                   # feed gap
+pad    0.3*lam               # air-box clearance on every side
