@@ -104,4 +104,4 @@ images/
 
 ## License
 
-© 2026 Hussein Al-Saadi. **All rights reserved.** This repository is shared for viewing and portfolio purposes only; no part of it may be copied, modified or reused without written permission. See [LICENSE](LICENSE).
+Released under the [MIT License](LICENSE). © 2026 Hussein Al-Saadi.
